@@ -1,0 +1,45 @@
+.dashboard {
+    width: 100%;
+    height: 300vh;
+    border: solid .5px #dc0e0e;
+}
+
+.side_menu {
+    height: 100%;
+    background-color: #dc0e0e;
+}
+
+.side_menu ul {
+    width: 100%;
+    margin-top: 35px;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.side_menu ul li {
+    width: 100%;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 6px 25px;
+    color: #fff;
+    border-radius: 15px;
+}
+
+.side_menu ul li:hover,
+.menuSelect {
+    color: #dc0e0e;
+    background-color: #fff;
+}
+
+.dashboard-content {
+    height: 100%;
+}
+
+.activeBarItem {
+    color: #dc0e0e;
+    background-color: #fff;
+}
